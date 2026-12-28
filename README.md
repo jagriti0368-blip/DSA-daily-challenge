@@ -7,6 +7,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0215-kth-largest-element-in-an-array) |
+| [0303-range-sum-query-immutable](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0347-top-k-frequent-elements) |
 ## Divide and Conquer
 |  |
@@ -40,4 +41,12 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0347-top-k-frequent-elements) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0303-range-sum-query-immutable) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->

@@ -9,6 +9,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0215-kth-largest-element-in-an-array) |
 | [0303-range-sum-query-immutable](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0560-subarray-sum-equals-k) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -33,6 +34,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0560-subarray-sum-equals-k) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -49,4 +51,5 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->

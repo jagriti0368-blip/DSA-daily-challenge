@@ -3,17 +3,17 @@ public:
     vector<int> productExceptSelf(vector<int>& nums) {
       int product=1;
       int suffixp=1;
-      vector<int>rightproduct(nums.size(),1);
-      vector<int>ans(nums.size());
+     
+      vector<int>ans(nums.size(),1);
       for(int i=nums.size()-2;i>=0;i--){
         suffixp*=nums[i+1];
-        rightproduct[i]=suffixp;
+        ans[i]=suffixp;
       } 
-      ans[0]=rightproduct[0];
+      
       for(int i=1;i<nums.size();i++)
       {
         product*=nums[i-1];
-        ans[i]=product*rightproduct[i];
+        ans[i]=product*ans[i];
 
       }
       return ans;

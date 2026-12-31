@@ -8,6 +8,7 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0347-top-k-frequent-elements) |
 | [0525-contiguous-array](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0525-contiguous-array) |
@@ -59,4 +60,8 @@
 | [0525-contiguous-array](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0724-find-pivot-index) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->

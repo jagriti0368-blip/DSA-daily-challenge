@@ -65,9 +65,14 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0011-container-with-most-water) |
+| [0125-valid-palindrome](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0011-container-with-most-water) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->

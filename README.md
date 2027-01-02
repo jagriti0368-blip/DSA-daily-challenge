@@ -7,6 +7,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0011-container-with-most-water) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0215-kth-largest-element-in-an-array](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0283-move-zeroes) |
@@ -66,6 +67,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
@@ -75,4 +77,8 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0125-valid-palindrome) |
+## Binary Search
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->

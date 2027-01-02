@@ -42,6 +42,7 @@
 | [0347-top-k-frequent-elements](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0347-top-k-frequent-elements) |
 | [0525-contiguous-array](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0560-subarray-sum-equals-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/1796-second-largest-digit-in-a-string) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -77,6 +78,7 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/0125-valid-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/jagriti0368-blip/DSA-daily-challenge/tree/master/1796-second-largest-digit-in-a-string) |
 ## Binary Search
 |  |
 | ------- |
